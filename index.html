@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#082f28" />
+  <title>نور الهداية | اختبار شرعي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-ornament ornament-right" aria-hidden="true"></div>
+  <div class="page-ornament ornament-left" aria-hidden="true"></div>
+
+  <main class="site-shell">
+    <section id="welcome-screen" class="welcome-screen screen" aria-labelledby="welcome-title">
+      <div class="welcome-card">
+        <div class="brand-mark brand-mark-large">
+          <img src="logo-noor-alhidaya.jpg" alt="شعار نور الهداية" />
+        </div>
+        <p class="kicker">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ</p>
+        <h1 id="welcome-title">اختبر معلوماتك الشرعية</h1>
+        <p class="welcome-text">رحلة قصيرة من المعرفة والنور؛ أجب عن الأسئلة وتعرّف إلى التفسير بعد كل مرحلة.</p>
+        <div class="welcome-details" aria-label="معلومات الاختبار">
+          <span>١٠ أسئلة</span><i></i><span>٣ مستويات</span><i></i><span>تعلّم وتقدّم</span>
+        </div>
+        <button id="start-btn" class="btn btn-gold btn-large" type="button">ابدأ الاختبار <span>←</span></button>
+      </div>
+    </section>
+
+    <section id="quiz-screen" class="quiz-screen screen hidden" aria-labelledby="site-title">
+      <header class="quiz-header">
+        <div class="brand-inline">
+          <div class="brand-mark"><img src="logo-noor-alhidaya.jpg" alt="شعار نور الهداية" /></div>
+          <div><p class="brand-overline">نور الهداية</p><h1 id="site-title">اختبار المعلومات الشرعية</h1></div>
+        </div>
+        <div id="level-badge" class="level-badge">المستوى الأول</div>
+      </header>
+
+      <div class="progress-section">
+        <div class="progress-label"><span id="question-counter">السؤال ١ من ١٠</span><span id="progress-percent">١٠٪</span></div>
+        <div class="progress-track" role="progressbar" aria-label="تقدم الاختبار" aria-valuemin="0" aria-valuemax="10" aria-valuenow="1"><div id="progress-bar" class="progress-bar"></div></div>
+      </div>
+
+      <article id="question-card" class="question-card" aria-live="polite">
+        <p id="question-number" class="question-number"></p>
+        <h2 id="question-text"></h2>
+        <div id="answers" class="answers" role="radiogroup" aria-label="خيارات الإجابة"></div>
+      </article>
+
+      <nav class="navigation" aria-label="التنقل بين الأسئلة">
+        <button id="previous-btn" class="btn btn-outline" type="button"><span>→</span> السابق</button>
+        <button id="next-btn" class="btn btn-green" type="button">التالي <span>←</span></button>
+      </nav>
+    </section>
+
+    <section id="result-screen" class="result-screen screen hidden" aria-live="polite">
+      <div class="result-card">
+        <div class="brand-mark result-logo"><img src="logo-noor-alhidaya.jpg" alt="شعار نور الهداية" /></div>
+        <p class="kicker">أتممت رحلتك المعرفية</p>
+        <h2>بارك الله فيك</h2>
+        <div class="score-display"><div class="score-inner"><span id="score-text">٠ / ١٠</span><small>درجتك</small></div></div>
+        <p id="encouragement" class="encouragement"></p>
+        <button id="restart-btn" class="btn btn-gold" type="button">إعادة الاختبار <span>↻</span></button>
+      </div>
+      <section class="review-section" aria-labelledby="review-title">
+        <div class="section-heading"><span></span><div><p>للتعلّم والمراجعة</p><h3 id="review-title">مراجعة الإجابات</h3></div><span></span></div>
+        <div id="review-list" class="review-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

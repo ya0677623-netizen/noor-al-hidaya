@@ -30,8 +30,8 @@ const quizQuestions = [
   {
     level: "easy",
     question: "من أول نبي بعث في الأرض ؟",
-    options: ["محمد", "آدم",نوح", "لوط"],
-    correctAnswer: 2,
+    options: ["محمد", "آدم","نوح", "لوط"],
+    correctAnswer: 3,
     explanation: ".آدم عليه السلام هو أول إنسان خلقه الله، وأول نبي أرسله الله."
   },
   {

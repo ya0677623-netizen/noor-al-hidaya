@@ -18,3 +18,5 @@
 
 @keyframes logoFloat{50%{transform:translateY(-6px);box-shadow:0 0 0 7px rgba(215,174,84,.15),0 13px 26px rgba(0,0,0,.23)}}@keyframes questionIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media(min-width:650px){.site-shell{width:min(100% - 40px,900px);padding:42px 0}.welcome-card{padding:58px 50px}.quiz-screen{padding:28px 38px}.answers{grid-template-columns:1fr 1fr}.result-card{padding:48px}.review-section{padding:30px}.review-item{padding:18px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.share-link{border:0;cursor:pointer;font-family:"Cairo",sans-serif}
